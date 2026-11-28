@@ -12,13 +12,6 @@ College of Information Engineering, Sichuan Agricultural University (`chenfeijia
 | `sccn/eegprep` | [#691](https://github.com/sccn/eegprep/pull/691) | Fix five MATLAB EEGLAB reference CI failures (Optimization Toolbox / `fminunc` guard, `assert_matlab_struct_near`, `kmeanscluster`, `pop_copyset`) | Open |
 | `sccn/eegprep` | [#697](https://github.com/sccn/eegprep/pull/697) | Implement `topoplot` `emarker`/`emarker2` MATLAB visual parity, option allow-list, and wrapper option splitting (`pop_spectopo`, `pop_envtopo`, `pop_timtopo`) | Open |
 
-### Manuscripts Under Review (First Author)
-
-- **BW-GeoTTA**: *Prior-Matched Bures-Wasserstein Geodesic Adaptation with Mahalanobis Shift Gating for Heterogeneous EEG Foundation Models* (*Biomedical Signal Processing and Control*, under review). Source-free, backpropagation-free streaming geometric test-time adapter (`<45 kB`, `0.45 ms/trial`) evaluated across `CBraMod`, `LUNA-Base/Large`, and `MIRepNet` on `OpenBMI`, `BNCI2014-001`, `Sleep-EDF-78`, and `EESM17` ear-EEG.
-- **DOF-FST-LTT-DS**: *Subject-Level Risk-Controlled Causal Dynamic Stopping for Wearable Dry-Electrode SSVEP-BCIs via Horizon-Calibrated Degrees-of-Freedom Scoring* (*Biomedical Signal Processing and Control*, under review). Strictly causal, model-agnostic Fixed-Sequence Learn-then-Test calibration compiled into a `0.0001 ms/step` 1D lookup table, validated across 172 subjects (Wearable dry-electrode SSVEP + 40-target BETA).
-
-*(Manuscript drafts and reproduction code are available upon request and will be made public upon publication.)*
-
 ### Selected EEG Repositories
 
 - [EEG-Denoising-Method-Based-on-Wavelet-Transform-and-ICA-Python](https://github.com/ChenfeiJiangSICAU/EEG-Denoising-Method-Based-on-Wavelet-Transform-and-ICA-Python): Offline EDF scalp EEG denoising combining 6-level `sym8` wavelet thresholding with Extended Infomax ICA and ICLabel.
