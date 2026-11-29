@@ -9,8 +9,8 @@ College of Information Engineering, Sichuan Agricultural University (`chenfeijia
 | :--- | :--- | :--- | :--- |
 | `sccn/eeglab` | [#986](https://github.com/sccn/eeglab/pull/986) | Make `runica` deterministic by default for reproducible ICA decomposition | Merged |
 | `sccn/eeglab` | [#987](https://github.com/sccn/eeglab/pull/987) | Use unbiased random signs in `erpimage` `erpalpha` permutation test | Merged |
-| `sccn/eegprep` | [#691](https://github.com/sccn/eegprep/pull/691) | Fix five MATLAB EEGLAB reference CI failures (Optimization Toolbox / `fminunc` guard, `assert_matlab_struct_near`, `kmeanscluster`, `pop_copyset`) | Open |
-| `sccn/eegprep` | [#697](https://github.com/sccn/eegprep/pull/697) | Implement `topoplot` `emarker`/`emarker2` MATLAB visual parity, option allow-list, and wrapper option splitting (`pop_spectopo`, `pop_envtopo`, `pop_timtopo`) | Open |
+| `sccn/eegprep` | [#697](https://github.com/sccn/eegprep/pull/697) | Implement `topoplot` `emarker`/`emarker2` MATLAB visual parity, option allow-list, and wrapper option splitting (`pop_spectopo`, `pop_envtopo`, `pop_timtopo`) | Merged |
+| `sccn/eegprep` | [#691](https://github.com/sccn/eegprep/pull/691) | Fix five MATLAB EEGLAB reference CI failures (Optimization Toolbox / `fminunc` guard, `assert_matlab_struct_near`, `kmeanscluster`, `pop_copyset`) | Ready to merge |
 
 ### Selected EEG Repositories
 
